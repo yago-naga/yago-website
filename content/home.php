@@ -10,6 +10,13 @@
 <h2>News</h2>
 
 <div class="news_item">
+<div class="news_time">November, 2026</div>
+<div class="news_text">
+Happy to see that YAGO features as one of three seminal contributions mentioned by <a href="https://www2027.thewebconf.org/">The Web Conference</a>!
+</div>
+</div>
+
+<div class="news_item">
 <div class="news_time">October, 2026</div>
 <div class="news_text">
 YAGO is now available on <a href="https://zenodo.org/records/10949648">Zenodo</a>!
